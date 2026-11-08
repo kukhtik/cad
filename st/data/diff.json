@@ -1,0 +1,684 @@
+{
+ "counts": {
+  "total": 35,
+  "placed": 24,
+  "tp": 20,
+  "fp": 4,
+  "fn": 2,
+  "tn": 9
+ },
+ "agreement": 0.8286,
+ "precision": 0.8333,
+ "recall": 0.9091,
+ "pos_median_m": 0.0,
+ "pos_p95_m": 0.22,
+ "pos_max_m": 0.25,
+ "layer_ok": 19,
+ "rows": [
+  {
+   "n": 1,
+   "class": "FP",
+   "truth_keep": false,
+   "our_keep": true,
+   "truth_xy": [
+    5032.42,
+    5563.27
+   ],
+   "our_xy": [
+    5032.42,
+    5563.27
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.69",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 2,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5030.37,
+    5559.74
+   ],
+   "our_xy": [
+    5030.37,
+    5559.74
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.62",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 3,
+   "class": "FP",
+   "truth_keep": false,
+   "our_keep": true,
+   "truth_xy": [
+    5036.97,
+    5560.31
+   ],
+   "our_xy": [
+    5036.97,
+    5560.31
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.84",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 4,
+   "class": "FN",
+   "truth_keep": true,
+   "our_keep": false,
+   "truth_xy": [
+    5036.79,
+    5560.32
+   ],
+   "our_xy": [
+    5036.79,
+    5560.32
+   ],
+   "delta_m": null,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.58",
+   "reason": "R3 ближе 0.18 м к точке #3"
+  },
+  {
+   "n": 5,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5035.5,
+    5571.79
+   ],
+   "our_xy": [
+    5035.5,
+    5571.79
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.56",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 6,
+   "class": "TN",
+   "truth_keep": false,
+   "our_keep": false,
+   "truth_xy": [
+    5035.55,
+    5572.77
+   ],
+   "our_xy": [
+    5035.55,
+    5572.77
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.66",
+   "reason": "R3 ближе 0.98 м к точке #5"
+  },
+  {
+   "n": 7,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5039.48,
+    5573.2
+   ],
+   "our_xy": [
+    5039.48,
+    5573.2
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.66",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 8,
+   "class": "TN",
+   "truth_keep": false,
+   "our_keep": false,
+   "truth_xy": [
+    5039.58,
+    5572.17
+   ],
+   "our_xy": [
+    5039.58,
+    5572.17
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.67",
+   "reason": "R3 ближе 1.03 м к точке #7"
+  },
+  {
+   "n": 9,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5040.05,
+    5570.49
+   ],
+   "our_xy": [
+    5040.05,
+    5570.49
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.63",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 10,
+   "class": "TN",
+   "truth_keep": false,
+   "our_keep": false,
+   "truth_xy": [
+    5039.96,
+    5569.25
+   ],
+   "our_xy": [
+    5039.96,
+    5569.25
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.55",
+   "reason": "R3 ближе 1.24 м к точке #9"
+  },
+  {
+   "n": 11,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5040.53,
+    5564.88
+   ],
+   "our_xy": [
+    5040.53,
+    5564.88
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.53",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 12,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5051.5,
+    5565.75
+   ],
+   "our_xy": [
+    5051.5,
+    5565.75
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.52",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 13,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5052.02,
+    5564.15
+   ],
+   "our_xy": [
+    5052.02,
+    5564.15
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.47",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 14,
+   "class": "TN",
+   "truth_keep": false,
+   "our_keep": false,
+   "truth_xy": [
+    5051.45,
+    5566.68
+   ],
+   "our_xy": [
+    5051.45,
+    5566.68
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.70",
+   "reason": "R3 ближе 0.93 м к точке #12"
+  },
+  {
+   "n": 15,
+   "class": "TN",
+   "truth_keep": false,
+   "our_keep": false,
+   "truth_xy": [
+    5051.85,
+    5566.74
+   ],
+   "our_xy": [
+    5051.85,
+    5566.74
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.60",
+   "reason": "R3 ближе 1.05 м к точке #12"
+  },
+  {
+   "n": 16,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5053.46,
+    5566.94
+   ],
+   "our_xy": [
+    5053.46,
+    5566.94
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.64",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 17,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5054.18,
+    5561.89
+   ],
+   "our_xy": [
+    5054.18,
+    5561.89
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.66",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 18,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5053.13,
+    5572.11
+   ],
+   "our_xy": [
+    5053.15,
+    5571.89
+   ],
+   "delta_m": 0.22,
+   "layer_truth": "14",
+   "layer_ours": "02",
+   "z_truth": "153.72",
+   "reason": "R1 крыльцо: слой 02"
+  },
+  {
+   "n": 19,
+   "class": "TN",
+   "truth_keep": false,
+   "our_keep": false,
+   "truth_xy": [
+    5052.81,
+    5574.21
+   ],
+   "our_xy": [
+    5052.96,
+    5574.41
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "02",
+   "z_truth": "154.14",
+   "reason": "R2 вытеснен точкой #20 (снаружи крыльца)"
+  },
+  {
+   "n": 20,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5051.83,
+    5574.33
+   ],
+   "our_xy": [
+    5051.73,
+    5574.35
+   ],
+   "delta_m": 0.1,
+   "layer_truth": "02",
+   "layer_ours": "02",
+   "z_truth": "154.14",
+   "reason": "R1 крыльцо: слой 02"
+  },
+  {
+   "n": 21,
+   "class": "FP",
+   "truth_keep": false,
+   "our_keep": true,
+   "truth_xy": [
+    5056.16,
+    5583.56
+   ],
+   "our_xy": [
+    5056.16,
+    5583.56
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.67",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 22,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5050.42,
+    5578.48
+   ],
+   "our_xy": [
+    5050.42,
+    5578.48
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.43",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 23,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5044.17,
+    5577.98
+   ],
+   "our_xy": [
+    5044.17,
+    5577.98
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.64",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 24,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5041.84,
+    5573.53
+   ],
+   "our_xy": [
+    5041.66,
+    5573.7
+   ],
+   "delta_m": 0.25,
+   "layer_truth": "02",
+   "layer_ours": "02",
+   "z_truth": "154.08",
+   "reason": "R1 крыльцо: слой 02"
+  },
+  {
+   "n": 25,
+   "class": "TN",
+   "truth_keep": false,
+   "our_keep": false,
+   "truth_xy": [
+    5041.01,
+    5573.48
+   ],
+   "our_xy": [
+    5040.92,
+    5573.71
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "02",
+   "z_truth": "153.68",
+   "reason": "R3 ближе 0.73 м к точке #24"
+  },
+  {
+   "n": 26,
+   "class": "TN",
+   "truth_keep": false,
+   "our_keep": false,
+   "truth_xy": [
+    5044.52,
+    5578.01
+   ],
+   "our_xy": [
+    5044.52,
+    5578.01
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.69",
+   "reason": "R3 ближе 0.35 м к точке #23"
+  },
+  {
+   "n": 27,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5042.66,
+    5582.0
+   ],
+   "our_xy": [
+    5042.66,
+    5582.0
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.22",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 28,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5035.33,
+    5581.0
+   ],
+   "our_xy": [
+    5035.33,
+    5581.0
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.43",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 29,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5035.3,
+    5573.14
+   ],
+   "our_xy": [
+    5035.3,
+    5573.14
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.63",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 30,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5034.82,
+    5577.28
+   ],
+   "our_xy": [
+    5034.82,
+    5577.28
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.63",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 31,
+   "class": "TN",
+   "truth_keep": false,
+   "our_keep": false,
+   "truth_xy": [
+    5034.14,
+    5581.16
+   ],
+   "our_xy": [
+    5034.14,
+    5581.16
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.60",
+   "reason": "R3 ближе 1.20 м к точке #28"
+  },
+  {
+   "n": 32,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5033.27,
+    5583.82
+   ],
+   "our_xy": [
+    5033.27,
+    5583.82
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.62",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 33,
+   "class": "FN",
+   "truth_keep": true,
+   "our_keep": false,
+   "truth_xy": [
+    5033.88,
+    5584.65
+   ],
+   "our_xy": [
+    5033.88,
+    5584.65
+   ],
+   "delta_m": null,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.64",
+   "reason": "R3 ближе 1.03 м к точке #32"
+  },
+  {
+   "n": 34,
+   "class": "TP",
+   "truth_keep": true,
+   "our_keep": true,
+   "truth_xy": [
+    5028.07,
+    5582.19
+   ],
+   "our_xy": [
+    5028.07,
+    5582.19
+   ],
+   "delta_m": 0.0,
+   "layer_truth": "14",
+   "layer_ours": "14",
+   "z_truth": "153.58",
+   "reason": "R4 рельеф: слой 14"
+  },
+  {
+   "n": 35,
+   "class": "FP",
+   "truth_keep": false,
+   "our_keep": true,
+   "truth_xy": [
+    5032.48,
+    5579.66
+   ],
+   "our_xy": [
+    5032.48,
+    5579.66
+   ],
+   "delta_m": null,
+   "layer_truth": "",
+   "layer_ours": "14",
+   "z_truth": "153.59",
+   "reason": "R4 рельеф: слой 14"
+  }
+ ]
+}
